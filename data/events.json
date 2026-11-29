@@ -1,40 +1,6 @@
 {
  "upcoming": [
   {
-   "date": "2026-11-20",
-   "dateText": "",
-   "time": "7:30 PM - 8:00 PM (calling hours)",
-   "title": "Calling hours for Bro. Edwin Blinkhorn (Doric Lodge), Masonic service",
-   "location": "Carpenter-Jenks Funeral Home, 659 E. Greenwich Ave, West Warwick, RI (address from an earlier Carpenter-Jenks notice; confirm)",
-   "source": "Class WhatsApp chat",
-   "firstSeen": "2026-11-04",
-   "group": "upcoming",
-   "rookieItems": [
-    {
-     "code": "A5",
-     "tentative": false
-    }
-   ],
-   "note": "Per a brother in the class chat, attending is part of the rookie award (official sheet now on this page; Lodge Master and Secretary sign off)"
-  },
-  {
-   "date": "2026-11-21",
-   "dateText": "",
-   "time": "Social 6 PM; dinner 7 PM",
-   "title": "Grand Lodge of Rhode Island Fall Festival",
-   "location": "950 North Quidnessett Rd, North Kingstown, RI",
-   "source": "Masonic email (Grand Lodge / lodge notice)",
-   "firstSeen": "2026-11-09",
-   "group": "upcoming",
-   "rookieItems": [
-    {
-     "code": "R4",
-     "tentative": true
-    }
-   ],
-   "note": "$40 per person. Tickets: https://rimasons.squarespace.com/shop/p/fall-festival (online sales close Fri Nov 13, noon; none at the door)"
-  },
-  {
    "date": "2026-12-01",
    "time": "Dinner 6 PM; lodge opens 7 PM",
    "title": "Harmony No. 9 stated meeting",
@@ -68,6 +34,33 @@
      "tentative": false
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "dateText": "",
+   "time": "12:00 PM",
+   "title": "Harmony Lodge Kids Christmas Party",
+   "location": "",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-20",
+   "group": "upcoming",
+   "rookieItems": [
+    {
+     "code": "R4",
+     "tentative": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "dateText": "",
+   "time": "",
+   "title": "Harmony Lodge Sick & Infirmed Visitations",
+   "location": "",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-24",
+   "group": "upcoming",
+   "rookieItems": []
   },
   {
    "date": "2027-01-05",
@@ -185,6 +178,62 @@
   }
  ],
  "past": [
+  {
+   "date": "2026-11-25",
+   "dateText": "",
+   "time": "6:00 PM",
+   "title": "Visit Joe Norris after surgery",
+   "location": "39 Amory Street, Providence, RI 02904",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-25",
+   "group": "past",
+   "rookieItems": []
+  },
+  {
+   "date": "2026-11-24",
+   "dateText": "",
+   "time": "",
+   "title": "Jacob's birthday class celebration",
+   "location": "TBD",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-13",
+   "group": "past",
+   "rookieItems": []
+  },
+  {
+   "date": "2026-11-21",
+   "dateText": "",
+   "time": "Social 6 PM; dinner 7 PM",
+   "title": "Grand Lodge of Rhode Island Fall Festival",
+   "location": "950 North Quidnessett Rd, North Kingstown, RI",
+   "source": "Masonic email (Grand Lodge / lodge notice)",
+   "firstSeen": "2026-11-09",
+   "group": "past",
+   "rookieItems": [
+    {
+     "code": "R4",
+     "tentative": true
+    }
+   ],
+   "note": "$40 per person. Tickets: https://rimasons.squarespace.com/shop/p/fall-festival (online sales close Fri Nov 13, noon; none at the door)"
+  },
+  {
+   "date": "2026-11-20",
+   "dateText": "",
+   "time": "7:30 PM - 8:00 PM (calling hours)",
+   "title": "Calling hours for Bro. Edwin Blinkhorn (Doric Lodge), Masonic service",
+   "location": "Carpenter-Jenks Funeral Home, 659 E. Greenwich Ave, West Warwick, RI (address from an earlier Carpenter-Jenks notice; confirm)",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-04",
+   "group": "past",
+   "rookieItems": [
+    {
+     "code": "A5",
+     "tentative": false
+    }
+   ],
+   "note": "Per a brother in the class chat, attending is part of the rookie award (official sheet now on this page; Lodge Master and Secretary sign off)"
+  },
   {
    "date": "2026-11-07",
    "dateText": "",
@@ -1428,6 +1477,17 @@
      "tentative": false
     }
    ]
+  },
+  {
+   "date": "",
+   "dateText": "",
+   "time": "",
+   "title": "Candidate interviews (first 6 candidates)",
+   "location": "",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-17",
+   "group": "undated",
+   "rookieItems": []
   }
  ]
 }
