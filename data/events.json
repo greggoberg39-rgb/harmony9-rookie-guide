@@ -1,41 +1,6 @@
 {
  "upcoming": [
   {
-   "date": "2026-12-01",
-   "time": "Dinner 6 PM; lodge opens 7 PM",
-   "title": "Harmony No. 9 stated meeting",
-   "location": "Harmony Lodge No. 9 at Doric Masonic Center, 1237 Reservoir Ave, Cranston, RI",
-   "source": "Standing schedule (1st Tuesday; dark July and August). Confirm in the monthly Trestle Board",
-   "firstSeen": "",
-   "group": "upcoming",
-   "rookieItems": [
-    {
-     "code": "R3",
-     "tentative": false
-    },
-    {
-     "code": "A3",
-     "tentative": true
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "dateText": "",
-   "time": "Time TBD",
-   "title": "Manchester EA (Entered Apprentice) degree",
-   "location": "Manchester Lodge No. 12, Manchester Hall, 585 Washington St, Anthony Village, Coventry, RI 02816",
-   "source": "Class WhatsApp chat",
-   "firstSeen": "2026-11-11",
-   "group": "upcoming",
-   "rookieItems": [
-    {
-     "code": "R1",
-     "tentative": false
-    }
-   ]
-  },
-  {
    "date": "2026-12-13",
    "dateText": "",
    "time": "12:00 PM",
@@ -178,6 +143,22 @@
   }
  ],
  "past": [
+  {
+   "date": "2026-12-04",
+   "dateText": "",
+   "time": "Time TBD",
+   "title": "Manchester EA (Entered Apprentice) degree",
+   "location": "Manchester Lodge No. 12, Manchester Hall, 585 Washington St, Anthony Village, Coventry, RI 02816",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-11",
+   "group": "past",
+   "rookieItems": [
+    {
+     "code": "R1",
+     "tentative": false
+    }
+   ]
+  },
   {
    "date": "2026-11-25",
    "dateText": "",
