@@ -19,9 +19,9 @@
   {
    "date": "2026-12-19",
    "dateText": "",
-   "time": "",
+   "time": "Breakfast 8 AM; visits 10:30 AM",
    "title": "Harmony Lodge Sick & Infirmed Visitations",
-   "location": "",
+   "location": "Athena's Diner, 1482 Park Ave, Cranston RI (breakfast)",
    "source": "Class WhatsApp chat",
    "firstSeen": "2026-11-24",
    "group": "upcoming",
@@ -143,6 +143,33 @@
   }
  ],
  "past": [
+  {
+   "date": "2026-12-09",
+   "dateText": "",
+   "time": "Lodge opens 6:30 PM",
+   "title": "Entered Apprentice Degree at Friendship Lodge No. 7",
+   "location": "Friendship Lodge No. 7, 1167 Putnam Pike, Glocester, RI",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-12-08",
+   "group": "past",
+   "rookieItems": [
+    {
+     "code": "R1",
+     "tentative": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "dateText": "",
+   "time": "",
+   "title": "Candidate interviews (first 6 candidates)",
+   "location": "",
+   "source": "Class WhatsApp chat",
+   "firstSeen": "2026-11-17",
+   "group": "past",
+   "rookieItems": []
+  },
   {
    "date": "2026-12-04",
    "dateText": "",
@@ -1458,17 +1485,6 @@
      "tentative": false
     }
    ]
-  },
-  {
-   "date": "",
-   "dateText": "",
-   "time": "",
-   "title": "Candidate interviews (first 6 candidates)",
-   "location": "",
-   "source": "Class WhatsApp chat",
-   "firstSeen": "2026-11-17",
-   "group": "undated",
-   "rookieItems": []
   }
  ]
 }
